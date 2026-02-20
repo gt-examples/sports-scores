@@ -1,0 +1,43 @@
+{
+  "1f45f94feb89c7ce": "Marcador deportivo en vivo que muestra la internacionalización con General Translation.",
+  "4517f6e1d9ca75f8": [
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    },
+    "'"
+  ],
+  "496f4b9a48eba645": "Completado",
+  "579e35d0bb5255e5": "Próximo",
+  "5fe149e22753b849": "En vivo",
+  "7a32c59d926d7dca": "Final",
+  "7a8eb4c9d5dc3026": {
+    "c": {
+      "c": "Esta es una aplicación de ejemplo creada con General Translation para demostrar la internacionalización. Las puntuaciones mostradas son ficticias.",
+      "i": 2,
+      "t": "p"
+    },
+    "i": 1,
+    "t": "footer"
+  },
+  "aadef1da886e1de2": "Marcadores Deportivos",
+  "b05ec52a0eda3bc3": "vs",
+  "de2901e1ccc45998": "Marcadores deportivos | General Translation",
+  "fb9753466c558894": {
+    "c": [
+      {
+        "c": "Marcador en Vivo",
+        "i": 2,
+        "t": "h2"
+      },
+      {
+        "c": "Puntuaciones de partidos en tiempo real de ligas de todo el mundo. Este ejemplo demuestra el formato de números según la configuración regional, la visualización de fecha y hora, y la ramificación de estados con General Translation.",
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  }
+}

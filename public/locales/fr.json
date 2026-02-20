@@ -1,0 +1,43 @@
+{
+  "1f45f94feb89c7ce": "Tableau de scores en direct illustrant l’internationalisation avec General Translation.",
+  "4517f6e1d9ca75f8": [
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    },
+    "'"
+  ],
+  "496f4b9a48eba645": "Terminé",
+  "579e35d0bb5255e5": "À venir",
+  "5fe149e22753b849": "En direct",
+  "7a32c59d926d7dca": "Final",
+  "7a8eb4c9d5dc3026": {
+    "c": {
+      "c": "Ceci est un exemple d'application développée avec General Translation pour illustrer l'internationalisation. Les scores affichés sont fictifs.",
+      "i": 2,
+      "t": "p"
+    },
+    "i": 1,
+    "t": "footer"
+  },
+  "aadef1da886e1de2": "Scores sportifs",
+  "b05ec52a0eda3bc3": "vs",
+  "de2901e1ccc45998": "Résultats sportifs | General Translation",
+  "fb9753466c558894": {
+    "c": [
+      {
+        "c": "Tableau de bord en direct",
+        "i": 2,
+        "t": "h2"
+      },
+      {
+        "c": "Scores de matchs en temps réel provenant de ligues du monde entier. Cet exemple illustre le formatage des nombres selon la locale, l'affichage des dates et heures, ainsi que la Branche de statut avec General Translation.",
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  }
+}
