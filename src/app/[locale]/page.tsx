@@ -83,27 +83,27 @@ const matches: Match[] = [
 
 function StatusBadge({ status, minute }: { status: MatchStatus; minute?: number }) {
   return (
-    <Branch
-      branch={status}
-      live={
-        <span className="inline-flex items-center gap-1.5 px-2 py-0.5 text-xs font-medium rounded-full bg-red-500/10 text-red-400 border border-red-500/20">
-          <span className="w-1.5 h-1.5 rounded-full bg-red-400 animate-pulse" />
-          <T>
+    <T>
+      <Branch
+        branch={status}
+        live={
+          <span className="inline-flex items-center gap-1.5 px-2 py-0.5 text-xs font-medium rounded-full bg-red-500/10 text-red-400 border border-red-500/20">
+            <span className="w-1.5 h-1.5 rounded-full bg-red-400 animate-pulse" />
             <Var>{minute}</Var>&apos;
-          </T>
-        </span>
-      }
-      finished={
-        <span className="inline-flex items-center px-2 py-0.5 text-xs font-medium rounded-full bg-neutral-800 text-neutral-400 border border-neutral-700">
-          <T>Final</T>
-        </span>
-      }
-      upcoming={
-        <span className="inline-flex items-center px-2 py-0.5 text-xs font-medium rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20">
-          <T>Upcoming</T>
-        </span>
-      }
-    />
+          </span>
+        }
+        finished={
+          <span className="inline-flex items-center px-2 py-0.5 text-xs font-medium rounded-full bg-neutral-800 text-neutral-400 border border-neutral-700">
+            Final
+          </span>
+        }
+        upcoming={
+          <span className="inline-flex items-center px-2 py-0.5 text-xs font-medium rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20">
+            Upcoming
+          </span>
+        }
+      />
+    </T>
   );
 }
 
@@ -186,7 +186,7 @@ export default async function Home() {
               target="_blank"
               rel="noopener noreferrer"
               className="text-neutral-400 hover:text-neutral-200 transition-colors"
-              aria-label="View on GitHub"
+              aria-label={gt("View on GitHub")}
             >
               <svg
                 width="20"
@@ -258,8 +258,12 @@ export default async function Home() {
         <T>
           <footer className="mt-16 pt-8 border-t border-neutral-800">
             <p className="text-xs text-neutral-600 text-center">
-              This is an example application built with General Translation to
-              demonstrate internationalization. Scores shown are fictional.
+              This is an example application built with{" "}
+              <a href="https://generaltranslation.com" className="underline hover:text-neutral-400" target="_blank" rel="noopener noreferrer">General Translation</a>{" "}
+              to demonstrate internationalization with{" "}
+              <a href="https://nextjs.org" className="underline hover:text-neutral-400" target="_blank" rel="noopener noreferrer">Next.js</a>.
+              Scores shown are fictional. Learn more about{" "}
+              <a href="https://generaltranslation.com/en-US/blog/multilingual-nextjs-seo" className="underline hover:text-neutral-400" target="_blank" rel="noopener noreferrer">multilingual SEO</a>.
             </p>
           </footer>
         </T>

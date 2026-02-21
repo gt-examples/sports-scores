@@ -1,28 +1,75 @@
 {
-  "1f45f94feb89c7ce": "Tableau de scores en direct illustrant l’internationalisation avec General Translation.",
-  "4517f6e1d9ca75f8": [
-    {
-      "i": 1,
-      "k": "_gt_value_1",
-      "v": "v"
-    },
-    "'"
-  ],
+  "0c730b7f189776b6": "Voir sur GitHub",
+  "1f45f94feb89c7ce": "Tableau de résultats sportifs en direct illustrant l’internationalisation avec General Translation.",
   "496f4b9a48eba645": "Terminé",
   "579e35d0bb5255e5": "À venir",
   "5fe149e22753b849": "En direct",
-  "7a32c59d926d7dca": "Final",
-  "7a8eb4c9d5dc3026": {
+  "aadef1da886e1de2": "Scores sportifs",
+  "b05b5571877d0552": {
+    "d": {
+      "b": {
+        "finished": {
+          "c": "Final",
+          "i": 2,
+          "t": "span"
+        },
+        "live": {
+          "c": [
+            {
+              "i": 3,
+              "t": "span"
+            },
+            {
+              "i": 4,
+              "k": "_gt_value_4",
+              "v": "v"
+            },
+            "'"
+          ],
+          "i": 2,
+          "t": "span"
+        },
+        "upcoming": {
+          "c": "À venir",
+          "i": 2,
+          "t": "span"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "b05ec52a0eda3bc3": "vs",
+  "c7a2bbad675391c6": {
     "c": {
-      "c": "Ceci est un exemple d'application développée avec General Translation pour illustrer l'internationalisation. Les scores affichés sont fictifs.",
+      "c": [
+        "Ceci est un exemple d'application créée avec ",
+        {
+          "c": "General Translation",
+          "i": 3,
+          "t": "a"
+        },
+        " pour démontrer l'internationalisation avec ",
+        {
+          "c": "Next.js",
+          "i": 4,
+          "t": "a"
+        },
+        ". Les scores affichés sont fictifs. En savoir plus sur le ",
+        {
+          "c": "référencement multilingue",
+          "i": 5,
+          "t": "a"
+        },
+        "."
+      ],
       "i": 2,
       "t": "p"
     },
     "i": 1,
     "t": "footer"
   },
-  "aadef1da886e1de2": "Scores sportifs",
-  "b05ec52a0eda3bc3": "vs",
   "de2901e1ccc45998": "Résultats sportifs | General Translation",
   "fb9753466c558894": {
     "c": [
@@ -32,7 +79,7 @@
         "t": "h2"
       },
       {
-        "c": "Scores de matchs en temps réel provenant de ligues du monde entier. Cet exemple illustre le formatage des nombres selon la locale, l'affichage des dates et heures, ainsi que la Branche de statut avec General Translation.",
+        "c": "Scores de matchs en temps réel provenant de ligues du monde entier. Cet exemple illustre le formatage des nombres selon la locale, l'affichage des dates et heures, ainsi que la gestion des statuts par Branche avec General Translation.",
         "i": 3,
         "t": "p"
       }

@@ -20,6 +20,24 @@
             "updatedAt": "2026-02-20T02:26:04.311Z",
             "postProcessHash": "709c62fcb0238fe290b49327c878b5e89bf937e8218b507dd3343375113bb457"
           }
+        },
+        "47ff23b6bef0f5a19a613b92377fd472b19254ea9add6013d1340a7ca65aa331": {
+          "es": {
+            "updatedAt": "2026-02-21T09:11:10.459Z",
+            "postProcessHash": "ca96ba5665b63aa1f155a0181a7eecd49e98349979fc4592f4d9e79d087831a4"
+          },
+          "fr": {
+            "updatedAt": "2026-02-21T09:11:10.460Z",
+            "postProcessHash": "885ea4173f90c10134c021d7df62733080e1b87df7c3ce667c020203d280d8cf"
+          },
+          "ja": {
+            "updatedAt": "2026-02-21T09:11:10.460Z",
+            "postProcessHash": "cb5cbdfb97baf36d9f7d7cff307a28ef2357aa7d8cc39c0b485e66d5aabced3b"
+          },
+          "zh": {
+            "updatedAt": "2026-02-21T09:11:10.460Z",
+            "postProcessHash": "a79271c5747ee924d16c6e1642f565b2a5b3488f1dfde6ddccc4a0167bb85d44"
+          }
         }
       }
     }

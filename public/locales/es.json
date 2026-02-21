@@ -1,33 +1,80 @@
 {
+  "0c730b7f189776b6": "Ver en GitHub",
   "1f45f94feb89c7ce": "Marcador deportivo en vivo que muestra la internacionalización con General Translation.",
-  "4517f6e1d9ca75f8": [
-    {
-      "i": 1,
-      "k": "_gt_value_1",
-      "v": "v"
-    },
-    "'"
-  ],
   "496f4b9a48eba645": "Completado",
   "579e35d0bb5255e5": "Próximo",
   "5fe149e22753b849": "En vivo",
-  "7a32c59d926d7dca": "Final",
-  "7a8eb4c9d5dc3026": {
+  "aadef1da886e1de2": "Marcadores Deportivos",
+  "b05b5571877d0552": {
+    "d": {
+      "b": {
+        "finished": {
+          "c": "Final",
+          "i": 2,
+          "t": "span"
+        },
+        "live": {
+          "c": [
+            {
+              "i": 3,
+              "t": "span"
+            },
+            {
+              "i": 4,
+              "k": "_gt_value_4",
+              "v": "v"
+            },
+            "'"
+          ],
+          "i": 2,
+          "t": "span"
+        },
+        "upcoming": {
+          "c": "Próximo",
+          "i": 2,
+          "t": "span"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "b05ec52a0eda3bc3": "vs",
+  "c7a2bbad675391c6": {
     "c": {
-      "c": "Esta es una aplicación de ejemplo creada con General Translation para demostrar la internacionalización. Las puntuaciones mostradas son ficticias.",
+      "c": [
+        "Esta es una aplicación de ejemplo creada con ",
+        {
+          "c": "General Translation",
+          "i": 3,
+          "t": "a"
+        },
+        " para demostrar la internacionalización con ",
+        {
+          "c": "Next.js",
+          "i": 4,
+          "t": "a"
+        },
+        ". Las puntuaciones mostradas son ficticias. Más información sobre ",
+        {
+          "c": "SEO multilingüe",
+          "i": 5,
+          "t": "a"
+        },
+        "."
+      ],
       "i": 2,
       "t": "p"
     },
     "i": 1,
     "t": "footer"
   },
-  "aadef1da886e1de2": "Marcadores Deportivos",
-  "b05ec52a0eda3bc3": "vs",
   "de2901e1ccc45998": "Marcadores deportivos | General Translation",
   "fb9753466c558894": {
     "c": [
       {
-        "c": "Marcador en Vivo",
+        "c": "Marcador en vivo",
         "i": 2,
         "t": "h2"
       },
